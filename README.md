@@ -21,7 +21,7 @@
   <img src="screenshot.png" alt="BFS Municipios Preview" width="800px">
 </div>
 
-> **Nota:** Agrega una captura de pantalla de tu aplicación como `screenshot.png` en la raíz del proyecto
+> **Nota:** Here goes a image
 
 ---
 
